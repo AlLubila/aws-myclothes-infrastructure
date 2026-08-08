@@ -1,0 +1,13 @@
+{
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Sid": "AllowGetMyClothesDBSecret",
+			"Effect": "Allow",
+			"Action": [
+				"secretsmanager:GetSecretValue"
+			],
+			"Resource": "arn:aws:secretsmanager:eu-west-3:427553887033:secret:rds!db-0548794f-336c-4752-af36-23a55dbc243b-ECZOxO"
+		}
+	]
+}
