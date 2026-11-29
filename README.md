@@ -2,6 +2,12 @@
 
 Production-ready AWS infrastructure for **MyClothes**, a multi-tier web application. The architecture is designed for high availability, scalability, security, and disaster recovery.
 
+## Explore the repository
+
+- [EC2 bootstrap](scripts/user-data.sh)
+- [Instance permissions](policies/iam_policy.json)
+- [Deployment screenshots](docs/images)
+
 ## Table of Contents
 
 - [Architecture](#architecture)
